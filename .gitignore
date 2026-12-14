@@ -5,3 +5,4 @@ __pycache__/
 *.onnx
 *.onnx.json
 .DS_Store
+chat_old.py
