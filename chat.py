@@ -6,7 +6,7 @@ import anthropic
 
 client = anthropic.Anthropic()
 MODEL = "claude-haiku-5-5"
-VOICE = "en_US-lessac-medium"
+VOICE = "en_US-amy-medium"
 PIPER_MODULE = "piper_tts"
 
 with open("system_prompt.txt") as f:
